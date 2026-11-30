@@ -180,6 +180,10 @@
     <None Include="..\Build\Assets\Materials\multi.material.json" />
     <None Include="..\Build\Assets\Materials\ogre.instance.json" />
     <None Include="..\Build\Assets\Materials\phong-default.material.json" />
+    <None Include="..\Build\Assets\Materials\reflection.instance.json" />
+    <None Include="..\Build\Assets\Materials\reflection.material.json" />
+    <None Include="..\Build\Assets\Materials\refraction.instance.json" />
+    <None Include="..\Build\Assets\Materials\refraction.material.json" />
     <None Include="..\Build\Assets\Materials\skybox.instance.json" />
     <None Include="..\Build\Assets\Materials\skybox.material.json" />
     <None Include="..\Build\Assets\Materials\wall.instance.json" />

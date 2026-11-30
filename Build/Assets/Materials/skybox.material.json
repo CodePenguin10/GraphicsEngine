@@ -3,10 +3,10 @@
 	"vertex_shader": "shaders/skybox.vert",
 	"fragment_shader": "shaders/cubemap.frag",
 	"textures": [ "cube_map" ],
-	"base_color": [ 1.0, 1.0, 1.0, 1.0 ],
-	"specular_color": [ 1.0, 1.0, 1.0 ],
-	"emissive_color": [ 0.0, 0.0, 0.0 ],
-	"shininess": 32.0,
-	"tiling": [ 1.0, 1.0 ],
-	"offset": [ 0.0, 0.0 ]
+	"pipeline": {
+		"cull_mode": "front",
+		"depth_compare": "less_equal",
+		"depth_test": true,
+		"depth_write":  false
+	}
 }
