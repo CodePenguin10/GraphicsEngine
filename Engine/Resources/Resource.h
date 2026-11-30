@@ -1,10 +1,9 @@
 #pragma once
-#include "Framework/Object.h"
 #include <memory>
 
 namespace nu
 {
-	class Resource : public Object
+	class Resource
 	{
 	public:
 		Resource() = default;
