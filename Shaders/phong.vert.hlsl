@@ -1,24 +1,21 @@
 #include "lighting.hlsli"
-#include "uniforms.hlsli"
 
-cbuffer ObjectUniforms : register(OBJECT_SLOT, VERTEX_UNIFORM_SPACE)
+cbuffer VertexUniforms : register(b0, space1)
 {
-    Object object;
+    float4x4 mvp;
+    float4x4 model;
+    float3 cameraPosition;
+    float padding1;
 };
 
-cbuffer FrameUniforms : register(FRAME_SLOT, VERTEX_UNIFORM_SPACE)
-{
-    Frame frame;
-}
-
-cbuffer lightUniforms : register(LIGHT_SLOT, VERTEX_UNIFORM_SPACE)
+cbuffer lightUniforms : register(b1, space1)
 {
     Light lights[MAX_LIGHTS];
     float3 ambient;
-    uint count;
+    uint numLights;
 };
 
-cbuffer MaterialUniforms : register(MATERIAL_SLOT, VERTEX_UNIFORM_SPACE)
+cbuffer MaterialUniforms : register(b2, space1)
 {
     Material material;
 };
@@ -28,7 +25,6 @@ struct Input
     float3 position : TEXCOORD0;
     float2 texcoord : TEXCOORD1;
     float3 normal : TEXCOORD2;
-    float3 tangent : TEXCOORD3;
 };
 
 struct Output
@@ -37,19 +33,16 @@ struct Output
     float2 texcoord : TEXCOORD0;
     float3 worldPosition : TEXCOORD1;
     float3 normal : TEXCOORD2;
-    float3 tangent : TEXCOORD3;
 };
 
 Output main(Input input)
 {
     Output output;
     output.texcoord = (input.texcoord * material.tiling) + material.offset;
+    output.position = mul(mvp, float4(input.position, 1.0f));
     
-    output.worldPosition = mul(object.model, float4(input.position, 1.0f)).xyz;
-    output.position = mul(frame.viewProjection, float4(output.worldPosition, 1.0f));
-    
-    output.normal = normalize(mul((float3x3) object.normalMatrix, input.normal));
-    output.tangent = normalize(mul((float3x3) object.model, input.tangent));
+    output.worldPosition = mul(model, float4(input.position, 1.0f)).xyz;
+    output.normal = normalize(mul((float3x3) model, input.normal));
     
     return output;
 }
