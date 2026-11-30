@@ -151,8 +151,8 @@
       "components": [
         {
           "type": "ModelComponent",
-          "model": "models/spot.obj",
-          "materials": [ "materials/spot.instance.json" ]
+          "model": "models/ogre.obj",
+          "materials": [ "materials/ogre.instance.json" ]
         }
       ]
     },
