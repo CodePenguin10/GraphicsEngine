@@ -40,7 +40,8 @@
           "type": "CameraComponent",
           "fov": 70,
           "near_plane": 0.001,
-          "far_plane": 5000
+          "far_plane": 5000,
+          "aspect_ratio": 1.0
         }
       ]
     },
@@ -133,7 +134,7 @@
         {
           "type": "ModelComponent",
           "model": "models/cube.obj",
-          "materials": [ "materials/spot.instance.json" ]
+          "materials": [ "materials/rtt.instance.json" ]
         }
       ]
     }
