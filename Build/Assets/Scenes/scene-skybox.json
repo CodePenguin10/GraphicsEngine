@@ -137,6 +137,18 @@
           "materials": [ "materials/rtt.instance.json" ]
         }
       ]
+    },
+    {
+      "name": "Post_Process",
+      "type": "Actor",
+      "active": false,
+      "components": [
+        {
+          "type": "ModelComponent",
+          "model": "models/quad.obj",
+          "materials": [ "materials/post-process.instance.json" ]
+        }
+      ]
     }
   ]
 }
