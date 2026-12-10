@@ -63,5 +63,6 @@
     <None Include="uniforms.hlsli">
       <Filter>Shaders</Filter>
     </None>
+    <None Include="utils.hlsli" />
   </ItemGroup>
 </Project>
