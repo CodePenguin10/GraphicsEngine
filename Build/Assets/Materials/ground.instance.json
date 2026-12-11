@@ -1,9 +1,9 @@
 {
 	"type": "material_instance",
 	"material": "materials/multi.material.json",
-	"tiling": [ 1, 1 ],
+	"tiling": [ 3, 3 ],
 	"textures": {
-		"base1_map": "textures/rock.png",
-		"base2_map": "textures/grass.png"
+		"base1_map": "textures/grass.png",
+		"base2_map": "textures/rock.png"
 	}
 }

@@ -193,6 +193,7 @@
     <None Include="..\Build\Assets\Materials\phong.material.json" />
     <None Include="..\Build\Assets\Materials\phong-normal.material .json" />
     <None Include="..\Build\Assets\Materials\spot.instance.json" />
+    <None Include="..\Build\Assets\Scenes\scene-final.json" />
     <None Include="..\Build\Assets\Scenes\scene-helmet.json" />
     <None Include="..\Build\Assets\Scenes\scene-skybox.json" />
     <None Include="..\Build\Assets\Scenes\scene.json" />

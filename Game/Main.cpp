@@ -39,7 +39,7 @@ int main()
     );
 
     Scene scene;
-    scene.Load("scenes/scene-skybox.json");
+    scene.Load("scenes/scene-final.json");
 
 
     // MAIN LOOP

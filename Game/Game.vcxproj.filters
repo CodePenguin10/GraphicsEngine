@@ -79,5 +79,8 @@
     <None Include="..\Build\Assets\Materials\post-process.material.json">
       <Filter>Assets\Materials</Filter>
     </None>
+    <None Include="..\Build\Assets\Scenes\scene-final.json">
+      <Filter>Assets</Filter>
+    </None>
   </ItemGroup>
 </Project>
