@@ -46,6 +46,40 @@
       ]
     },
     {
+      "name": "Point",
+      "type": "Actor",
+      "tag": "Light",
+      "transform": {
+        "position": [ 5, 4, -5 ]
+      },
+      "components": [
+        {
+          "type": "LightComponent",
+          "light_type": "point",
+          "color": [ 1, 1, 1 ],
+          "intensity": 2,
+          "range": 100.0
+        }
+      ]
+    },
+    {
+      "name": "Spot",
+      "type": "Actor",
+      "tag": "Light",
+      "transform": {
+        "position": [ 1, 4, 2.5 ]
+      },
+      "components": [
+        {
+          "type": "LightComponent",
+          "light_type": "spot",
+          "color": [ 1, 1, 1 ],
+          "intensity": 2,
+          "range": 50.0
+        }
+      ]
+    },
+    {
       "name": "Ground",
       "type": "Actor",
       "tag": "Plane",
@@ -58,23 +92,6 @@
           "type": "ModelComponent",
           "model": "models/Plane.obj",
           "materials": [ "materials/ground.instance.json" ]
-        }
-      ]
-    },
-    {
-      "name": "Light2",
-      "type": "Actor",
-      "tag": "Light",
-      "transform": {
-        "position": [ 0, 4, 2 ]
-      },
-      "components": [
-        {
-          "type": "LightComponent",
-          "light_type": "point",
-          "color": [ 1, 1, 1 ],
-          "intensity": 2,
-          "range": 100.0
         }
       ]
     },
